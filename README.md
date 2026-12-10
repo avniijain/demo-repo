@@ -1,4 +1,4 @@
-# demo-repo
+# demo-repository
 
 A small Flask Bookmarks API used only to exercise a reusable CloudGuard CI workflow from another repository. It keeps dependencies to Flask and Werkzeug so scanners have a small, predictable surface.
 
@@ -128,5 +128,3 @@ Do not commit real tokens. Organization is passed by the workflow input, not sto
 3. Confirm Sonar steps fail or skip as designed, without leaking secret values in logs.
 
 Pipeline test.
-
-### Testing
