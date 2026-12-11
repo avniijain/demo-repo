@@ -1,4 +1,4 @@
-# demo-repository
+# demo-repo
 
 A small Flask Bookmarks API used only to exercise a reusable CloudGuard CI workflow from another repository. It keeps dependencies to Flask and Werkzeug so scanners have a small, predictable surface.
 
