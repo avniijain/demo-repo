@@ -3,7 +3,6 @@
 A small Flask Bookmarks API used only to exercise a reusable CloudGuard CI workflow from another repository. It keeps dependencies to Flask and Werkzeug so scanners have a small, predictable surface.
 
 ## Layout
-
 - `app/` — Flask package (`create_app()` factory, in-memory bookmarks store)
 - `tests/` — pytest coverage of the HTTP API
 - `requirements.in` / `requirements-dev.in` — pinned top-level deps
@@ -127,4 +126,4 @@ Do not commit real tokens. Organization is passed by the workflow input, not sto
 2. Re-run the workflow pipeline.
 3. Confirm Sonar steps fail or skip as designed, without leaking secret values in logs.
 
-Pipeline test.
+
